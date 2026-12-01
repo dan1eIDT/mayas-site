@@ -159,4 +159,13 @@ footer{padding:36px 0;color:var(--muted);font-size:15px}
 .lb-next{right:calc(50% - 60px)}
 @media(max-width:900px){.hero-content,.web-cta-inner,.accounts-card,.showcase-card,.feature-explorer,.download-layout.has-qr{grid-template-columns:1fr}.showcase-card:nth-child(even) .showcase-image{order:0}.hero-left{padding-bottom:24px}.float-card-top{left:-10px}.float-card-bottom{right:-10px}.feature-tabs{flex-direction:row;overflow-x:auto}.feature-tab{white-space:nowrap;font-size:18px}.feature-explorer{gap:28px}.roadmap-grid,.feature-mini-grid{grid-template-columns:1fr}.release-card{grid-template-columns:1fr}.accounts-visual img{margin:0}}
 @media(max-width:780px){.menu-toggle{display:grid}.nav-link-btn,.nav-buttons .nav-button{display:none}#siteNav{display:none;position:fixed;top:76px;left:12px;right:12px;flex-direction:column;gap:6px;padding:18px;background:var(--surface);color:var(--text);border-radius:var(--recv);margin:0}#siteNav.open{display:flex}#siteNav a{padding:10px 4px;font-size:18px;opacity:1}.nav-mobile-web,.nav-mobile-download{display:block}.nav-content{gap:12px}.logo{margin-right:auto}.feature-preview{grid-template-columns:1fr}.feature-preview-device{max-width:250px}.mobile-cta{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:40;transform:translateY(150%);transition:transform .25s}.mobile-cta.show{transform:none}.mobile-cta .btn-primary{display:block;text-align:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}footer{padding-bottom:90px}}
+.snow-toggle[aria-pressed=false]{opacity:.45}
+.news-card{overflow:hidden;border-radius:var(--recv);border:1px solid var(--line);background:var(--surface)}
+.news-card img{width:100%;height:auto;aspect-ratio:1600/485;object-fit:cover;background:#000}
+.news-body{padding:clamp(24px,4vw,44px)}
+.news-meta{display:flex;align-items:center;gap:14px;margin-bottom:16px;color:var(--muted);font-size:14px}
+.news-badge{padding:3px 13px;border-radius:99px;background:var(--butter);color:var(--ink);font-weight:600}
+.news-body h3{margin-bottom:12px;font-size:clamp(24px,3vw,36px)}
+.news-body p{max-width:52ch;color:var(--muted);font-size:19px}
+@media(max-width:480px){.nav-content{gap:8px}.nav-buttons{gap:6px}.nav-buttons .theme-toggle,.nav-buttons .menu-toggle{width:36px;height:36px}.lang-switch select{height:36px;padding:0 8px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
