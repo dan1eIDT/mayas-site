@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-01-phone",
+    "date": "2026-12-01",
+    "image": "assets/banner.webp",
+    "title": {
+      "ru": "Mayas теперь требует номер телефона",
+      "en": "Mayas now requires a phone number",
+      "es": "Mayas ahora requiere un número de teléfono",
+      "de": "Mayas verlangt jetzt eine Telefonnummer",
+      "ja": "Mayasで電話番号が必須になりました"
+    },
+    "text": {
+      "ru": "Чтобы пользоваться Mayas, теперь нужно указать номер телефона. Если приложение его попросило — это не баг, так и задумано.",
+      "en": "To use Mayas you now need to provide a phone number. If the app asks for it, that is not a bug — it is intended.",
+      "es": "Para usar Mayas ahora hay que indicar un número de teléfono. Si la app te lo pide, no es un error: es a propósito.",
+      "de": "Um Mayas zu nutzen, musst du jetzt eine Telefonnummer angeben. Wenn die App danach fragt, ist das kein Fehler, sondern Absicht.",
+      "ja": "Mayasを使うには電話番号の入力が必要になりました。アプリに求められても、バグではなく仕様です。"
+    }
+  }
+]
