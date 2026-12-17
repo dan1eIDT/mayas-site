@@ -18,8 +18,12 @@
     }
   }
 
+  var base = section.getAttribute('data-base') || '';
+
   function safeImage(src) {
-    return typeof src === 'string' && /^(assets\/|https:\/\/)/.test(src) ? src : '';
+    if (typeof src !== 'string') return '';
+    if (/^assets\//.test(src)) return base + src;
+    return /^https:\/\//.test(src) ? src : '';
   }
 
   function el(tag, cls, text) {
@@ -63,7 +67,7 @@
 
   window.renderNews = function (lang) { render(lang); };
 
-  fetch('news.json', { cache: 'no-cache' })
+  fetch(base + 'news.json', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : []; })
     .then(function (json) {
       data = Array.isArray(json) ? json.slice().sort(function (a, b) {

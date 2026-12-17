@@ -1,945 +1,189 @@
-<!-- Copyright (C) 2026 ProjectIDT -->
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-depth="0" data-page="home">
 <head>
-    <meta charset="UTF-8">
-    <meta name="google-site-verification" content="UQ3hJtpeZolY_0ev39SC3MqFQp-1guD1jHJbRdCWzvQ" />
-    <meta name="yandex-verification" content="50db2838363483e3" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="meta_title">Mayas</title>
-
-    <meta name="description" data-i18n-attr="content" data-i18n="meta_description" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба: чаты, звонки, группы, каналы, несколько аккаунтов и кастомизация профиля. Скачать APK.">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#5b3fa0">
-    <link rel="canonical" href="https://mayasapp.ru/">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Mayas">
-    <meta property="og:description" data-i18n-attr="content" data-i18n="meta_description" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба: чаты, звонки, группы, каналы, несколько аккаунтов и кастомизация профиля. Скачать APK.">
-    <meta property="og:image" content="https://mayasapp.ru/assets/screenshot8.png">
-    <meta property="og:url" content="https://mayasapp.ru/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:site_name" content="Mayas">
-    <meta property="og:locale" content="ru_RU">
-    <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:image:width" content="1080">
-    <meta property="og:image:height" content="746">
-    <meta property="og:image:alt" content="Mayas — веб-версия мессенджера">
-    <meta name="twitter:title" content="Mayas — мессенджер для Android: чаты, звонки, каналы">
-    <meta name="twitter:description" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба: чаты, звонки, группы, каналы, несколько аккаунтов и кастомизация профиля. Скачать APK.">
-    <meta name="twitter:image" content="https://mayasapp.ru/assets/screenshot8.png">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://mayasapp.ru/#website", "url": "https://mayasapp.ru/", "name": "Mayas", "inLanguage": ["ru", "en", "es", "de", "ja"], "publisher": {"@id": "https://mayasapp.ru/#org"}}, {"@type": "Organization", "@id": "https://mayasapp.ru/#org", "name": "Project IDT", "url": "https://mayasapp.ru/", "logo": "https://mayasapp.ru/assets/app_icon.png", "sameAs": ["https://github.com/dan1eIDT", "https://github.com/dan1eIDT/Mayas"]}, {"@type": "SoftwareApplication", "@id": "https://mayasapp.ru/#app", "name": "Mayas", "description": "Mayas — бесплатный мессенджер с открытым кодом для Android и веба: чаты, звонки, группы, каналы, несколько аккаунтов и кастомизация профиля. Скачать APK.", "applicationCategory": "CommunicationApplication", "operatingSystem": "Android", "url": "https://mayasapp.ru/", "image": "https://mayasapp.ru/assets/screenshot8.png", "downloadUrl": "https://github.com/dan1eIDT/Mayas/releases/latest", "codeRepository": "https://github.com/dan1eIDT/Mayas", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://mayasapp.ru/#org"}}]}</script>
-
-    <link rel="icon" type="image/png" href="assets/app_icon.png">
-    <link rel="apple-touch-icon" href="assets/app_icon.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/main.css">
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="UQ3hJtpeZolY_0ev39SC3MqFQp-1guD1jHJbRdCWzvQ" />
+<meta name="yandex-verification" content="50db2838363483e3" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="t_home">Mayas — мессенджер для Android и Web: чаты, каналы, звонки</title>
+<meta name="description" data-i18n="d_home" data-i18n-attr="content" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба. Чаты, каналы, звонки, несколько аккаунтов и своё оформление профиля.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://mayasapp.ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mayas">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Mayas — мессенджер для Android и Web: чаты, каналы, звонки">
+<meta property="og:description" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба. Чаты, каналы, звонки, несколько аккаунтов и своё оформление профиля.">
+<meta property="og:url" content="https://mayasapp.ru/">
+<meta property="og:image" content="https://mayasapp.ru/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mayas — мессенджер для Android и Web">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mayas — мессенджер для Android и Web: чаты, каналы, звонки">
+<meta name="twitter:description" content="Mayas — бесплатный мессенджер с открытым кодом для Android и веба. Чаты, каналы, звонки, несколько аккаунтов и своё оформление профиля.">
+<meta name="twitter:image" content="https://mayasapp.ru/assets/og.png">
+<link rel="icon" type="image/png" href="assets/app_icon.png">
+<link rel="apple-touch-icon" href="assets/app_icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>try{if(localStorage.getItem("mayas-theme")==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://mayasapp.ru/#website", "url": "https://mayasapp.ru/", "name": "Mayas", "inLanguage": ["ru", "en", "es", "de", "ja"], "publisher": {"@id": "https://mayasapp.ru/#org"}}, {"@type": "Organization", "@id": "https://mayasapp.ru/#org", "name": "Project IDT", "url": "https://mayasapp.ru/", "logo": "https://mayasapp.ru/assets/app_icon.png", "sameAs": ["https://github.com/dan1eIDT", "https://github.com/dan1eIDT/Mayas"]}, {"@type": "SoftwareApplication", "@id": "https://mayasapp.ru/#app", "name": "Mayas", "description": "Mayas — бесплатный мессенджер с открытым кодом для Android и веба. Чаты, каналы, звонки, несколько аккаунтов и своё оформление профиля.", "applicationCategory": "CommunicationApplication", "operatingSystem": "Android", "url": "https://mayasapp.ru/", "image": "https://mayasapp.ru/assets/og.png", "downloadUrl": "https://github.com/dan1eIDT/Mayas/releases/latest", "codeRepository": "https://github.com/dan1eIDT/Mayas", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://mayasapp.ru/#org"}}]}</script>
 </head>
 <body>
-<header class="navbar"><div class="container nav-content">
-<a class="logo" href="./" style="text-decoration:none"><img class="logo-icon" src="assets/app_icon.png" alt="Mayas"><span>Mayas</span></a>
-<nav id="siteNav"><a href="#features" data-i18n="nav_features">Возможности</a><a href="#screenshots" data-i18n="nav_screenshots">Скриншоты</a><a href="#download" data-i18n="nav_download">Скачать</a><a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="https://web.mayasapp.ru/" class="nav-mobile-web" target="_blank" rel="noopener" data-i18n="nav_web">Веб-версия</a><a href="https://github.com/dan1eIDT/Mayas/releases/latest" class="nav-mobile-download" data-apk data-i18n="download_btn">Скачать APK</a></nav>
-<div class="nav-buttons"><button id="snowToggle" class="theme-toggle snow-toggle" type="button" data-snow-toggle aria-label="Snow" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.93 7l14.14 10M4.93 17L19.07 7"/></svg></button>
-<button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme"><svg class="i-a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="i-b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
-<div class="lang-switch"><select id="langSelect" aria-label="Language"><option value="ru">RU</option><option value="en">EN</option><option value="es">ES</option><option value="de">DE</option><option value="ja">JA</option></select></div>
-<a href="https://web.mayasapp.ru/" class="nav-link-btn" target="_blank" rel="noopener" data-i18n="nav_web">Веб-версия</a>
-<a href="https://github.com/dan1eIDT/Mayas/releases/latest" class="nav-button" data-apk target="_blank" rel="noopener noreferrer" data-i18n="nav_download_btn">Скачать</a>
-<button id="menuToggle" class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteNav"><svg class="i-a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="i-b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div></header>
+<header class="nav"><div class="wrap nav-in">
+<a class="logo" href="./" aria-label="Mayas"><img src="assets/app_icon.png" alt="" width="28" height="28"><span>Mayas</span></a>
+<nav class="nav-links" id="siteNav" aria-label="Main"><a href="features/" data-i18n="nav_features">Возможности</a><a href="download/" data-i18n="nav_download">Скачать</a><a href="releases/" data-i18n="nav_releases">Релизы</a><a href="faq/" data-i18n="nav_faq">FAQ</a><a href="about/" data-i18n="nav_about">О проекте</a><a class="m-only" href="https://web.mayasapp.ru/" target="_blank" rel="noopener" data-i18n="nav_web">Веб-версия</a></nav>
+<div class="nav-end">
+<a class="nav-web" href="https://web.mayasapp.ru/" target="_blank" rel="noopener" data-i18n="nav_web">Веб-версия</a>
+<div class="lang"><select id="langSelect" aria-label="Язык" data-i18n-aria="aria_lang"><option value="ru">RU</option><option value="en">EN</option><option value="es">ES</option><option value="de">DE</option><option value="ja">JA</option></select></div>
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Тема" data-i18n-aria="aria_theme"><svg class="i-a" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="i-b" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg></button>
+<a class="btn btn-primary btn-sm" href="https://github.com/dan1eIDT/Mayas/releases/latest" data-apk rel="noopener" data-i18n="nav_download">Скачать</a>
+<button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Меню" data-i18n-aria="aria_menu" aria-expanded="false" aria-controls="siteNav"><svg class="i-a" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg><svg class="i-b" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div></div></header>
 <main>
-<section class="hero"><div class="container hero-content">
-<div class="hero-left">
-<a href="https://github.com/dan1eIDT/Mayas/releases" class="version-badge" id="versionBadge" target="_blank" rel="noopener" hidden><span id="versionBadgeText"></span></a>
-<h1 data-i18n-html="hero_title">Mayas — общение<br>без границ</h1>
-<p data-i18n="hero_desc">Современный мессенджер с чатами, звонками, группами и глубокой кастомизацией профиля.</p>
-<div class="hero-pills"><span data-i18n="hero_pill1">Android</span><span data-i18n="hero_pill2">Web</span><span data-i18n="hero_pill3">Open source</span></div>
-<div class="hero-buttons"><a href="#download" class="btn-primary" data-i18n="hero_btn_download">Скачать APK</a><a href="https://web.mayasapp.ru/" class="btn-secondary" target="_blank" rel="noopener" data-i18n="hero_btn_web">Веб-версия</a><a href="https://github.com/dan1eIDT" class="btn-secondary" target="_blank" rel="noopener" data-i18n="hero_btn_github">GitHub создателя</a></div>
+
+<section class="hero">
+<div class="wrap">
+<span class="eyebrow rise" style="--d:.05s">Mayas · Android · Web</span>
+<h1 class="rise" style="--d:.12s" data-i18n-html="hero_title_h">Пиши, звони.<br>Выгляди как хочешь.</h1>
+<p class="lead rise" style="--d:.22s" data-i18n="hero_lead">Mayas — независимый мессенджер с открытым кодом. В нём есть чаты, каналы и звонки, а профиль можно оформить под себя.</p>
+<div class="btn-row rise" style="--d:.32s">
+<a class="btn btn-primary" href="https://github.com/dan1eIDT/Mayas/releases/latest" data-apk rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 21h14"/></svg><span data-i18n="btn_android">Скачать для Android</span></a>
+<a class="btn btn-secondary" href="https://web.mayasapp.ru/" target="_blank" rel="noopener"><span data-i18n="btn_web">Открыть Web</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
 </div>
-<div class="hero-device-wrap">
-<div class="phone"><img src="assets/hero.webp" alt="Диалог в мессенджере Mayas для Android" fetchpriority="high"></div>
-</div></div></section>
-<section id="news" class="news" hidden><div class="container">
-<div class="section-heading reveal"><h2 data-i18n="news_title">Новости</h2></div>
-<div id="newsList" class="news-list" aria-live="polite"></div>
-</div></section>
-<section id="features" class="features"><div class="container">
-<div class="section-heading reveal"><h2 data-i18n="features_title">Возможности</h2><p data-i18n="features_desc">Нажми на категорию и посмотри, как она выглядит внутри Mayas.</p></div>
-<div class="feature-explorer reveal">
-<div class="feature-tabs" role="tablist"><button class="feature-tab is-active" type="button" role="tab" aria-selected="true" data-feature="chat"><b data-i18n="feature1_title">Чаты</b></button><button class="feature-tab" type="button" role="tab" aria-selected="false" data-feature="messages"><b data-i18n="feature5_title">Сообщения</b></button><button class="feature-tab" type="button" role="tab" aria-selected="false" data-feature="profile"><b data-i18n="feature_profile_title">Профиль</b></button><button class="feature-tab" type="button" role="tab" aria-selected="false" data-feature="shop"><b data-i18n="feature4_title">Сообщества</b></button></div>
-<div class="feature-preview"><div class="feature-preview-copy"><h3 id="featurePreviewTitle">Чаты</h3><p id="featurePreviewDesc">Личные сообщения и групповые беседы.</p><p class="feature-preview-meta" data-i18n="feature_switch_hint">Выбери другую вкладку</p></div><div class="feature-preview-device"><img id="featurePreviewImage" src="assets/screenshot1.webp" alt="Mayas — чаты" loading="lazy"></div></div>
+<p class="hero-meta rise" style="--d:.4s"><span data-apk-meta hidden></span><span data-i18n="hero_meta">Бесплатно · Открытый код · Android и Web</span></p>
+<div class="hero-stage">
+<div class="phone "><img src="assets/screenshot7.webp" alt="Mayas — профиль" width="720" height="1597" loading="lazy" decoding="async"></div>
+<div class="phone "><img src="assets/screenshot1.webp" alt="Mayas — список чатов" width="720" height="1597" fetchpriority="high" decoding="async"></div>
+<div class="phone "><img src="assets/screenshot5.webp" alt="Mayas — канал" width="720" height="1597" loading="lazy" decoding="async"></div>
 </div>
-<div class="feature-mini-grid">
-<div class="card reveal"><h3 data-i18n="feature2_title">Звонки</h3><p data-i18n="feature2_desc">Голосовая и видеосвязь.</p></div>
-<div class="card reveal"><h3 data-i18n="feature7_title">Кастомизация</h3><p data-i18n="feature7_desc">Темы, рамки и оформление профиля.</p></div>
 </div>
-<div class="accounts-card reveal"><div class="accounts-copy"><h3 data-i18n="accounts_title">Несколько аккаунтов</h3><p data-i18n="accounts_desc">Переключайся между профилями в пару касаний.</p></div><div class="accounts-visual"><img src="assets/accounts-sheet.webp" alt="Mayas — переключение аккаунтов" loading="lazy"></div></div>
-</div></section>
-<section id="screenshots" class="screenshots"><div class="container">
-<div class="screenshots-head"><h2 data-i18n="screenshots_title">Скриншоты</h2><p data-i18n="screenshots_desc">Как маяс выглядит изнутри — от чатов до кастомизации профиля.</p><p data-i18n="screenshots_hint">Нажми на скриншот, чтобы посмотреть крупно</p></div>
-<div class="screenshots-grid"><div class="shot reveal" data-cap="shot_cap_1"><div class="shot-inner"><img src="assets/screenshot1.webp" alt="Mayas — список чатов" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_2"><div class="shot-inner"><img src="assets/screenshot5.webp" alt="Mayas — канал" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_3"><div class="shot-inner"><img src="assets/screenshot7.webp" alt="Mayas — профиль" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_4"><div class="shot-inner"><img src="assets/screenshot4.webp" alt="Mayas — магазин" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_5"><div class="shot-inner"><img src="assets/screenshot2.webp" alt="Mayas — настройки" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_6"><div class="shot-inner"><img src="assets/screenshot3.webp" alt="Mayas — подписка MAYAS+" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_7"><div class="shot-inner"><img src="assets/screenshot6.webp" alt="Mayas — Mesh-сеть" loading="lazy"></div></div><div class="shot reveal" data-cap="shot_cap_8"><div class="shot-inner"><img src="assets/screenshot9.webp" alt="Mayas — профиль канала" loading="lazy"></div></div></div></div></section>
-<section id="roadmap" class="roadmap"><div class="container">
-<div class="section-heading reveal"><h2 data-i18n="roadmap_title">Mayas продолжает расти</h2><p data-i18n="roadmap_desc">Здесь можно следить за направлениями проекта без обещаний точных дат.</p></div>
-<div class="roadmap-grid"><article class="roadmap-card is-done reveal"><span class="roadmap-state" data-i18n="roadmap_done">ГОТОВО</span><h3 data-i18n="roadmap_done_title">Основа Mayas</h3><ul><li data-i18n="roadmap_done_1">Android-приложение</li><li data-i18n="roadmap_done_2">Чаты и сообщества</li><li data-i18n="roadmap_done_3">Web-версия</li></ul></article><article class="roadmap-card is-next reveal"><span class="roadmap-state" data-i18n="roadmap_next">В РАБОТЕ</span><h3 data-i18n="roadmap_next_title">Развитие общения</h3><ul><li data-i18n="roadmap_next_1">Поиск и навигация</li><li data-i18n="roadmap_next_2">Эффекты и оформление сообщений</li><li data-i18n="roadmap_next_3">Улучшения звонков</li></ul></article><article class="roadmap-card  reveal"><span class="roadmap-state" data-i18n="roadmap_plan">ПЛАНЫ</span><h3 data-i18n="roadmap_plan_title">Дальнейшие обновления</h3><ul><li data-i18n="roadmap_plan_1">Новые возможности профиля</li><li data-i18n="roadmap_plan_2">Новые инструменты общения</li><li data-i18n="roadmap_plan_3">Клиент для Windows</li></ul></article></div></div></section>
-<section class="changelog"><div class="container">
-<div class="changelog-head reveal"><div><h2 data-i18n="changelog_title">Последние обновления</h2><p data-i18n="changelog_desc">Список подтягивается напрямую из GitHub Releases.</p></div><a class="btn-secondary" href="https://github.com/dan1eIDT/Mayas/releases" target="_blank" rel="noopener" data-i18n="changelog_all">Все релизы</a></div>
-<div id="releaseList" class="release-list" aria-live="polite"><div class="release-loading" data-i18n="changelog_loading">Загружаем релизы…</div></div></div></section>
-<section id="faq" class="faq"><div class="container"><div class="faq-head reveal"><h2 data-i18n="faq_title">Частые вопросы</h2><p data-i18n="faq_desc">Всё, что стоит знать перед установкой.</p></div><div class="faq-list"><details class="faq-item reveal"><summary><span data-i18n="faq_q1">Mayas — это официальный Telegram?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><p data-i18n="faq_a1">Нет. Mayas — самостоятельный независимый проект, разрабатываемый с нуля. Он не связан с Telegram, WhatsApp или другими мессенджерами.</p></details><details class="faq-item reveal"><summary><span data-i18n="faq_q2">На каких платформах доступен Mayas?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><p data-i18n="faq_a2">Android — через APK из GitHub Releases, а также веб-версия, которая открывается прямо в браузере без установки.</p></details><details class="faq-item reveal"><summary><span data-i18n="faq_q3">Сколько стоит Mayas?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><p data-i18n="faq_a3">Приложение бесплатно, исходный код открыт и доступен на GitHub. Подписка MAYAS+ пока в разработке (WIP).</p></details><details class="faq-item reveal"><summary><span data-i18n="faq_q4">Почему APK, а не Google Play?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><p data-i18n="faq_a4">Mayas — молодой независимый проект, публикация в Google Play пока не выполнена. APK устанавливается напрямую и обновляется через GitHub Releases.</p></details><details class="faq-item reveal"><summary><span data-i18n="faq_q5">Как сообщить об ошибке или предложить идею?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary><p data-i18n="faq_a5">Через Issues в репозитории проекта на GitHub — ссылку можно найти в шапке сайта.</p></details></div></div></section>
-<section class="web-cta"><div class="container web-cta-inner reveal"><div class="web-cta-copy"><h2 data-i18n="web_title">Открой Mayas прямо сейчас</h2><p data-i18n="web_desc">Не хочешь устанавливать APK? Веб-версия уже готова и открывается в браузере.</p><a href="https://web.mayasapp.ru/" class="btn-primary" target="_blank" rel="noopener" data-i18n="web_btn">Открыть веб-версию</a></div>
-<div class="browser-mockup"><div class="browser-bar"><span></span><span></span><span></span><div>mayas-47778.web.app</div></div><img src="assets/screenshot8.png" alt="Mayas Web" loading="lazy"></div></div></section>
-<section id="download" class="download"><div class="container download-layout" id="downloadLayout">
-<div class="download-copy"><h2 data-i18n="download_title">Готов попробовать?</h2><p data-i18n="download_desc">Скачай Mayas и присоединяйся уже сегодня.</p><a href="https://github.com/dan1eIDT/Mayas/releases/latest" class="btn-primary big" data-apk data-i18n="download_btn">Скачать APK</a><p class="apk-meta" data-apk-meta hidden></p><a href="install/" class="download-install" data-install-link data-i18n="download_install">Как установить</a></div>
-<div class="download-qr" id="downloadQr" hidden><div class="qr-box" id="qrBox"></div><strong data-i18n="qr_title">Скачать на телефон</strong><span data-i18n="qr_hint">Наведи камеру телефона на QR-код — откроется страница установки.</span></div>
-</div></section>
+</section>
+
+<section class="section" id="platforms">
+<div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-i18n="p_eye">Платформы</span><h2 data-i18n-html="p_title_h">В телефоне<br>и в браузере.</h2><p class="lead" data-i18n="p_lead">Приложение для Android и веб-версия уже работают. До Windows пока не добрались, но он в планах.</p></div>
+<div class="plat-grid">
+<article class="plat reveal">
+<div class="plat-top"><span class="mono">01</span><span class="tag ok" data-i18n="st_ok">Доступно</span></div>
+<h3>Android</h3><p data-i18n="p_and_d">Ставится из APK. Новые версии выходят в GitHub Releases.</p>
+<div class="plat-vis"><div class="phone "><img src="assets/screenshot1.webp" alt="Mayas на Android" width="720" height="1597" loading="lazy" decoding="async"></div></div>
+</article>
+<article class="plat reveal" style="--d:.1s">
+<div class="plat-top"><span class="mono">02</span><span class="tag ok" data-i18n="st_ok">Доступно</span></div>
+<h3>Web</h3><p data-i18n="p_web_d">Ничего устанавливать не надо: открой в браузере и войди в свой аккаунт.</p>
+<div class="plat-vis"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>web.mayasapp.ru</span></div><img src="assets/screenshot8.png" alt="Mayas Web" width="1080" height="746" loading="lazy" decoding="async"></div></div>
+</article>
+<article class="plat reveal" style="--d:.2s">
+<div class="plat-top"><span class="mono">03</span><span class="tag plan" data-i18n="st_plan">В планах</span></div>
+<h3>Desktop</h3><p data-i18n="p_desk_d">Клиент для Windows в планах. А пока веб-версия работает в любом десктопном браузере.</p>
+<div class="plat-vis"><div class="win-ghost">Windows</div></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="features">
+<div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-i18n="m_eye">Общение</span><h2 data-i18n-html="m_title_h">Личка, группы,<br>каналы.</h2><p class="lead" data-i18n="m_lead">Всё лежит в одном списке, искать по разным разделам не нужно.</p></div>
+<div class="showcase">
+<div class="sc-list reveal" role="tablist">
+<button class="sc-item" type="button" role="tab" aria-selected="true"><h3 data-i18n="m1_t">Чаты</h3><p data-i18n="m1_d">Личные и групповые переписки с аватарами и статусами.</p></button>
+<button class="sc-item" type="button" role="tab" aria-selected="false"><h3 data-i18n="m2_t">Сообщения и реакции</h3><p data-i18n="m2_d">Отправляй текст и медиа, отвечай эмодзи-реакциями. Важное можно закрепить.</p></button>
+<button class="sc-item" type="button" role="tab" aria-selected="false"><h3 data-i18n="m3_t">Каналы</h3><p data-i18n="m3_d">Пиши для подписчиков, делись ссылкой на канал и смотри, сколько людей прочитало.</p></button>
+</div>
+<div class="sc-stage reveal" style="--d:.15s"><div class="phone">
+<img class="on" src="assets/screenshot1.webp" alt="Mayas — чаты" width="720" height="1597" loading="lazy">
+<img src="assets/screenshot5.webp" alt="Mayas — сообщения и реакции" width="720" height="1597" loading="lazy">
+<img src="assets/screenshot9.webp" alt="Mayas — канал" width="720" height="1597" loading="lazy">
+</div></div>
+</div>
+<div class="facts reveal">
+<div><b data-i18n="f1_t">Звонки</b><span data-i18n="f1_d">Голосовая и видеосвязь.</span></div>
+<div><b data-i18n="f2_t">Несколько аккаунтов</b><span data-i18n="f2_d">Переключайся между профилями в пару касаний.</span></div>
+<div><b data-i18n="f3_t">Mesh-сеть</b><span data-i18n="f3_d">Поиск устройств рядом и автовключение, когда пропадает интернет.</span></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="customization">
+<div class="wrap">
+<div class="head center reveal"><span class="eyebrow" data-i18n="c_eye">Персонализация</span><h2 data-i18n-html="c_title_h">Профиль,<br>как тебе надо.</h2><p class="lead" data-i18n="c_lead">Повесь рамку, включи свечение, поставь статус и выбери, как выглядят сообщения.</p></div>
+<div class="cust">
+<figure class="reveal"><div class="phone "><img src="assets/screenshot7.webp" alt="Mayas — профиль" width="720" height="1597" loading="lazy" decoding="async"></div><h3 data-i18n="c1_t">Профиль</h3><p data-i18n="c1_d">Аватар в рамке, свечение вокруг и эмодзи рядом с именем.</p></figure>
+<figure class="reveal" style="--d:.1s"><div class="phone "><img src="assets/screenshot4.webp" alt="Mayas — магазин" width="720" height="1597" loading="lazy" decoding="async"></div><h3 data-i18n="c2_t">Mayas Store</h3><p data-i18n="c2_d">Здесь берут стили сообщений, рамки и статусы. Выходить из приложения не надо.</p></figure>
+<figure class="reveal" style="--d:.2s"><div class="phone "><img src="assets/screenshot3.webp" alt="Mayas — Mayas+" width="720" height="1597" loading="lazy" decoding="async"></div><h3 data-i18n="c3_t">Mayas+</h3><p data-i18n="c3_d">Градиентный ник, золотой значок и премиум-рамки. Оформляется за монеты.</p></figure>
+</div>
+<div class="chips reveal"><span class="chip" data-i18n="chip_themes">Темы</span><span class="chip" data-i18n="chip_frames">Рамки</span><span class="chip" data-i18n="chip_glow">Свечение</span><span class="chip" data-i18n="chip_status">Эмодзи-статусы</span><span class="chip" data-i18n="chip_react">Реакции</span><span class="chip" data-i18n="chip_styles">Стили сообщений</span></div>
+</div>
+</section>
+
+<section class="section alt" id="ecosystem">
+<div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-i18n="e_eye">Что дальше</span><h2 data-i18n-html="e_title_h">Что уже есть<br>и что впереди.</h2><p class="lead" data-i18n="e_lead">Магазин и Mesh-сеть уже в приложении. Плагины и боты пока нет, и дат мы не называем.</p></div>
+<div class="bento">
+<article class="cell c3 has-img reveal"><div class="txt"><span class="tag ok" data-i18n="st_ok">Доступно</span><h3 data-i18n="c2_t">Mayas Store</h3><p data-i18n="e1_d">Стили сообщений, рамки и статусы за внутренние монеты.</p></div><div class="phone "><img src="assets/screenshot4.webp" alt="Mayas — магазин" width="720" height="1597" loading="lazy" decoding="async"></div></article>
+<article class="cell c3 has-img reveal" style="--d:.1s"><div class="txt"><span class="tag ok" data-i18n="st_ok">Доступно</span><h3 data-i18n="f3_t">Mesh-сеть</h3><p data-i18n="e2_d">Связь с устройствами рядом. Можно включить автоматически, когда пропадает интернет.</p></div><div class="phone "><img src="assets/screenshot6.webp" alt="Mayas — Mesh-сеть" width="720" height="1597" loading="lazy" decoding="async"></div></article>
+<article class="cell c3 plan reveal"><span class="tag wip" data-i18n="st_wip">В разработке</span><h3 data-i18n="e3_t">Плагины</h3><p data-i18n="e3_d">Чтобы добавлять в приложение новые функции. Делаем.</p></article>
+<article class="cell c3 plan reveal" style="--d:.1s"><span class="tag plan" data-i18n="st_plan">В планах</span><h3 data-i18n="e4_t">Боты</h3><p data-i18n="e4_d">Боты и сервисы прямо в чатах. Пока только идея в плане.</p></article>
+</div>
+<div class="roadmap">
+<div class="rm-col reveal"><h3 data-i18n="rm_now">В работе</h3><ul><li data-i18n="rm1">Поиск и навигация</li><li data-i18n="rm2">Эффекты и оформление сообщений</li><li data-i18n="rm3">Улучшения звонков</li></ul></div>
+<div class="rm-col reveal" style="--d:.1s"><h3 data-i18n="rm_next">Планы</h3><ul><li data-i18n="rm4">Новые возможности профиля</li><li data-i18n="rm5">Новые инструменты общения</li><li data-i18n="rm6">Клиент для Windows</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="section philo" id="philosophy">
+<div class="wrap">
+<h2 class="reveal" data-i18n-html="ph_title_h">Не вместо.<br><em>Вместе.</em></h2>
+<p class="lead reveal" style="--d:.1s" data-i18n="ph_lead">Не надо никуда переезжать и удалять привычные мессенджеры. Поставь Mayas рядом: у него свой характер, своё оформление и открытый код.</p>
+<small class="reveal" style="--d:.2s" data-i18n="ph_note">Mayas — независимый проект и не связан с Telegram, WhatsApp или другими сервисами.</small>
+</div>
+</section>
+
+<section class="section alt" id="updates">
+<div class="wrap">
+<div class="head reveal"><span class="eyebrow" data-i18n="u_eye">Обновления</span><h2 data-i18n="u_title">Что нового.</h2><p class="lead" data-i18n="u_lead">Список версий берётся прямо из GitHub Releases.</p></div>
+<div class="upd reveal"><div data-latest><p class="state-msg" data-i18n="rel_loading">Загружаем релизы…</p></div><div id="news" data-base="" hidden><div id="newsList" class="news-list" aria-live="polite"></div></div></div>
+<p style="margin-top:28px"><a class="link" href="releases/" data-i18n="u_all">Все релизы</a></p>
+</div>
+</section>
+
+<section class="section cta" id="download">
+<div class="wrap">
+<h2 class="reveal" data-i18n="cta_title">Попробуй Mayas.</h2>
+<p class="lead reveal" style="--d:.08s" data-i18n="cta_lead">Скачай на Android или просто открой в браузере. Бесплатно.</p>
+<div class="btn-row reveal" style="--d:.16s">
+<a class="btn btn-primary" href="https://github.com/dan1eIDT/Mayas/releases/latest" data-apk rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 21h14"/></svg><span data-i18n="btn_android">Скачать для Android</span></a>
+<a class="btn btn-secondary" href="https://web.mayasapp.ru/" target="_blank" rel="noopener"><span data-i18n="btn_web">Открыть Web</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<a class="btn btn-secondary" href="https://github.com/dan1eIDT/Mayas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21"/></svg><span>GitHub</span></a>
+</div>
+<p class="apk-meta" data-apk-meta hidden></p>
+<p class="cta-sub reveal"><a class="link" href="install/" data-install-link data-i18n="btn_install">Как установить</a></p>
+<div class="qr reveal" id="downloadQr" hidden><div class="qr-box" id="qrBox"></div><div><b data-i18n="qr_t">Скачать на телефон</b><span data-i18n="qr_d">Наведи камеру — откроется страница установки.</span></div></div>
+</div>
+</section>
+
 </main>
-<footer><div class="container footer-content"><span>Project IDT 2026</span><div><a href="install/" data-install-link data-i18n="download_install">Как установить</a><a href="status/" data-i18n="footer_status">Статус</a><a href="tos.html" data-i18n="footer_terms">Условия</a><a href="https://github.com/dan1eIDT" target="_blank" rel="noopener">GitHub</a></div></div></footer>
-<div class="mobile-cta" id="mobileCta"><a href="https://github.com/dan1eIDT/Mayas/releases/latest" class="btn-primary" data-apk data-i18n="download_btn">Скачать APK</a></div>
-<script src="assets/snow.js" defer></script><script src="assets/news.js" defer></script><script src="assets/vendor/qrcode.min.js"></script><script src="assets/qr.js"></script><script src="assets/apk.js"></script><script>
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
-
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // Mobile nav toggle
-  const menuToggle = document.getElementById('menuToggle');
-  const siteNav = document.getElementById('siteNav');
-
-  function closeMobileNav() {
-    siteNav.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    document.documentElement.classList.remove('nav-open');
-  }
-
-  menuToggle.addEventListener('click', () => {
-    const isOpen = siteNav.classList.toggle('open');
-    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    document.documentElement.classList.toggle('nav-open', isOpen);
-  });
-
-  document.addEventListener('click', (e) => {
-    if (!siteNav.classList.contains('open')) return;
-    if (siteNav.contains(e.target) || menuToggle.contains(e.target)) return;
-    closeMobileNav();
-  });
-
-  siteNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', closeMobileNav);
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMobileNav();
-  });
-
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 780) closeMobileNav();
-  });
-
-  // Subtle header state while scrolling
-  const navbar = document.querySelector('.navbar');
-  const downloadQr = document.getElementById('downloadQr');
-  if (downloadQr && !/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
-    try {
-      MayasQR.render(document.getElementById('qrBox'), new URL('install/', window.location.href).href, { logo: 'assets/app_icon.png', label: 'QR' });
-      downloadQr.hidden = false;
-      document.getElementById('downloadLayout').classList.add('has-qr');
-    } catch (_) {}
-  }
-
-  let navCompact = false;
-  const updateNavbar = () => {
-    const y = window.scrollY;
-    if (!navCompact && y > 48) navCompact = true;
-    else if (navCompact && y < 12) navCompact = false;
-    navbar.classList.toggle('scrolled', navCompact);
-  };
-  updateNavbar();
-  window.addEventListener('scroll', updateNavbar, { passive: true });
-
-  const mobileCta = document.getElementById('mobileCta');
-  if (mobileCta && 'IntersectionObserver' in window) {
-    const hidden = new Set();
-    const watch = [document.querySelector('.hero-buttons'), document.getElementById('download'), document.querySelector('footer')].filter(Boolean);
-    const ctaIo = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) hidden.add(en.target); else hidden.delete(en.target);
-      });
-      mobileCta.classList.toggle('show', hidden.size === 0);
-    }, { threshold: 0.05 });
-    watch.forEach((el) => ctaIo.observe(el));
-  }
-
-
-  const featureData = {
-    chat: { titleKey: 'feature1_title', descKey: 'feature1_desc', tag: 'CHAT', image: 'assets/screenshot1.webp', alt: 'Mayas — чаты' },
-    messages: { titleKey: 'feature5_title', descKey: 'feature5_desc', tag: 'MESSAGES', image: 'assets/screenshot5.webp', alt: 'Mayas — сообщения' },
-    profile: { titleKey: 'feature_profile_title', descKey: 'feature_profile_desc', tag: 'PROFILE', image: 'assets/screenshot7.webp', alt: 'Mayas — профиль' },
-    shop: { titleKey: 'feature4_title', descKey: 'feature4_desc', tag: 'SHOP', image: 'assets/screenshot4.webp', alt: 'Mayas — магазин' }
-  };
-
-  function getTranslation(lang, key, fallback = '') {
-    const dict = translations[lang] || translations.ru;
-    return dict[key] ?? translations.ru[key] ?? fallback;
-  }
-
-  const translations = {
-    ru: {
-      meta_title: "Mayas — мессенджер для Android: чаты, звонки, каналы",
-      meta_description: "Mayas — бесплатный мессенджер с открытым кодом для Android и веба: чаты, звонки, группы, каналы, несколько аккаунтов и кастомизация профиля. Скачать APK.",
-      nav_features: "Возможности",
-      nav_screenshots: "Скриншоты",
-      nav_customization: "Кастомизация",
-      nav_download: "Скачать",
-      nav_web: "Веб-версия",
-      nav_download_btn: "Скачать",
-      hero_title: "Mayas.<br>Мессенджер с рамками, свечением и магазином, где всё дорого.",
-      hero_desc: "Чаты, звонки, группы и каналы. Есть Android-приложение и веб-версия, код открыт.",
-      hero_btn_download: "Скачать APK",
-      hero_btn_web: "Веб-версия",
-      hero_btn_github: "GitHub создателя",
-      hero_eyebrow: "MAYAS / MESSENGER",
-      hero_pill1: "Android",
-      hero_pill2: "Web",
-      hero_pill3: "Open source",
-      platform_kicker: "Один аккаунт - круто",
-      nav_roadmap: "Roadmap",
-      features_kicker: "ВОЗМОЖНОСТИ",
-      features_desc: "Интерфейс построен вокруг общения (наверное). Нажми на категорию и посмотри, как она выглядит внутри Mayas.",
-      feature_live: "MAYAS / LIVE PREVIEW",
-      feature_switch_hint: "Выбери другую вкладку",
-      feature5_title: "Сообщения", feature5_desc: "Текст, медиа, реакции и оформление сообщений.",
-      feature7_title: "Кастомизация", feature7_desc: "Темы, рамки и оформление профиля.",
-      custom_kicker: "ТВОЙ ПРОФИЛЬ", custom_control_glow: "Свечение", custom_control_frame: "Рамка", custom_control_status: "Статус", custom_control_note: "Нажми — превью изменится", custom_preview_sub: "Твой профиль, твои правила.",
-      roadmap_kicker: "ЧТО ДАЛЬШЕ", roadmap_title: "Что дальше", roadmap_desc: "Без точных дат: будет готово — тогда будет.",
-      roadmap_done: "ГОТОВО", roadmap_done_title: "Уже есть", roadmap_done_1: "Android-приложение", roadmap_done_2: "Чаты и сообщества", roadmap_done_3: "Web-версия",
-      roadmap_next: "В РАБОТЕ", roadmap_next_title: "Над чем сижу", roadmap_next_1: "Поиск и навигация", roadmap_next_2: "Эффекты и оформление сообщений", roadmap_next_3: "Улучшения звонков",
-      roadmap_plan: "ПЛАНЫ", roadmap_plan_title: "Потом", roadmap_plan_1: "Новые возможности профиля", roadmap_plan_2: "Новые инструменты общения", roadmap_plan_3: "Клиент для Windows",
-      changelog_kicker: "GITHUB / RELEASES", changelog_title: "Последние обновления", changelog_desc: "Список подтягивается напрямую из GitHub Releases.", changelog_all: "Все релизы", changelog_loading: "Загружаем релизы…", changelog_error: "Не удалось загрузить релизы. Открыть GitHub →", changelog_release: "Релиз", changelog_no_notes: "Без описания релиза." ,
-      feature_profile_title: "Профиль", feature_profile_desc: "Рамки, свечение и статусы помогают выделить твой профиль.",
-
-      stats1_label: "Основное приложение",
-      stats2_label: "Работает прямо в браузере",
-      stats3_label: "Исходный код проекта",
-      web_kicker: "MAYAS WEB",
-      web_title: "Открой Mayas прямо сейчас",
-      web_desc: "Не хочешь устанавливать APK? Веб-версия уже готова и открывается в браузере.",
-      web_btn: "Открыть веб-версию",
-      features_title: "Просто список функций",
-      feature1_title: "Чаты",
-      feature1_desc: "Личные сообщения и групповые беседы.",
-      feature2_title: "Звонки",
-      feature2_desc: "Голосовая и видеосвязь.",
-      feature3_title: "Сообщества",
-      feature3_desc: "Создавай группы и каналы.",
-      feature4_title: "Магазин",
-      feature4_desc: "Йоу, крутой магазин. Цены дорогие, правда.",
-      screenshots_title: "Скриншоты",
-      screenshots_desc: "Как маяс выглядит изнутри — от чатов до кастомизации профиля.",
-      customization_title: "Сделай профиль своим",
-      customization_desc: "Рамки, переливашки, статусы.",
-      custom_li1: "Свечение профиля",
-      custom_li2: "Уникальные рамки",
-      custom_li3: "Эмодзи-статусы",
-      download_title: "Готов попробовать?",
-      download_desc: "Скачай APK с GitHub и ставь. Это бесплатно.",
-      download_btn: "Скачать APK",
-      download_install: "Как установить",
-      qr_title: "Скачать на телефон",
-      qr_hint: "Наведи камеру телефона на QR-код — откроется страница установки.",
-      footer_terms: "Условия", footer_status: "Статус",
-      nav_faq: "FAQ",
-      faq_title: "Частые вопросы",
-      faq_desc: "Всё, что стоит знать перед установкой.",
-      accounts_kicker: "АККАУНТЫ",
-      accounts_title: "Несколько аккаунтов",
-      accounts_desc: "Переключайся между профилями в пару касаний.",
-      screenshots_hint: "Нажми на скриншот, чтобы посмотреть крупно",
-      lb_close: "Закрыть",
-      lb_prev: "Назад",
-      lb_next: "Вперёд",
-      shot_cap_1: "Список чатов",
-      shot_cap_2: "Канал",
-      shot_cap_3: "Профиль",
-      shot_cap_4: "Магазин",
-      shot_cap_5: "Настройки",
-      shot_cap_6: "Подписка MAYAS+",
-      shot_cap_7: "Mesh-сеть",
-      shot_cap_8: "Профиль канала",
-      faq_q1: "Mayas — это официальный Telegram?",
-      faq_a1: "Нет. Mayas — самостоятельный независимый проект, разрабатываемый с нуля. Он не связан с Telegram, WhatsApp или другими мессенджерами.",
-      faq_q2: "На каких платформах доступен Mayas?",
-      faq_a2: "Android — через APK из GitHub Releases, а также веб-версия, которая открывается прямо в браузере без установки.",
-      faq_q3: "Сколько стоит Mayas?",
-      faq_a3: "Приложение бесплатно, исходный код открыт и доступен на GitHub. Подписка MAYAS+ пока в разработке (WIP).",
-      faq_q4: "Почему APK, а не Google Play?",
-      faq_a4: "Mayas — молодой независимый проект, публикация в Google Play пока не выполнена. APK устанавливается напрямую и обновляется через GitHub Releases.",
-      faq_q5: "Как сообщить об ошибке или предложить идею?",
-      faq_a5: "Через Issues в репозитории проекта на GitHub — ссылку можно найти в шапке сайта.",
-      news_title: "Новости",
-      news_badge: "Новость"
-    },
-    en: {
-      meta_title: "Mayas — Android messenger with chats, calls and channels",
-      meta_description: "Mayas — a free open-source messenger for Android and web: chats, calls, groups, channels, multiple accounts and profile customization. Download the APK.",
-      nav_features: "Features",
-      nav_screenshots: "Screenshots",
-      nav_customization: "Customization",
-      nav_download: "Download",
-      nav_web: "Web version",
-      nav_download_btn: "Download",
-      hero_title: "Mayas.<br>A messenger with frames, glow and a shop where everything is overpriced.",
-      hero_desc: "Chats, calls, groups and channels. There is an Android app and a web version, and the code is open.",
-      hero_btn_download: "Download APK",
-      hero_btn_web: "Web version",
-      hero_btn_github: "Creator's GitHub",
-      hero_eyebrow: "MAYAS / MESSENGER",
-      hero_pill1: "Android",
-      hero_pill2: "Web",
-      hero_pill3: "Open source",
-      platform_kicker: "One account - cool",
-      nav_roadmap: "Roadmap",
-      features_kicker: "FEATURES", features_desc: "The interface is built around communication (probably). Tap a category to see how it looks inside Mayas.", feature_live: "MAYAS / LIVE PREVIEW", feature_switch_hint: "Choose another tab",
-      feature5_title: "Messages", feature5_desc: "Text, media, reactions and message styling.", feature7_title: "Customization", feature7_desc: "Themes, frames and profile styling.",
-      custom_kicker: "YOUR PROFILE", custom_control_glow: "Glow", custom_control_frame: "Frame", custom_control_status: "Status", custom_control_note: "Tap to change the preview", custom_preview_sub: "Your profile, your rules.",
-      roadmap_kicker: "WHAT'S NEXT", roadmap_title: "What's next", roadmap_desc: "No exact dates: it ships when it is ready.", roadmap_done: "DONE", roadmap_done_title: "Already here", roadmap_done_1: "Android app", roadmap_done_2: "Chats and communities", roadmap_done_3: "Web version", roadmap_next: "IN PROGRESS", roadmap_next_title: "Working on", roadmap_next_1: "Search and navigation", roadmap_next_2: "Message effects and styling", roadmap_next_3: "Call improvements", roadmap_plan: "PLANS", roadmap_plan_title: "Later", roadmap_plan_1: "New profile options", roadmap_plan_2: "New communication tools", roadmap_plan_3: "Windows client",
-      changelog_kicker: "GITHUB / RELEASES", changelog_title: "Latest updates", changelog_desc: "This list is loaded directly from GitHub Releases.", changelog_all: "All releases", changelog_loading: "Loading releases…", changelog_error: "Could not load releases. Open GitHub →", changelog_release: "Release", changelog_no_notes: "No release notes." ,
-      feature_profile_title: "Profile", feature_profile_desc: "Frames, glow and statuses help make your profile stand out.",
-
-      stats1_label: "Main application",
-      stats2_label: "Runs in your browser",
-      stats3_label: "Project source code",
-      web_kicker: "MAYAS WEB",
-      web_title: "Open Mayas right now",
-      web_desc: "Don’t want to install the APK? The web version is ready in your browser.",
-      web_btn: "Open web version",
-      features_title: "Just a list of features",
-      feature1_title: "Chats",
-      feature1_desc: "Direct messages and group conversations.",
-      feature2_title: "Calls",
-      feature2_desc: "Voice and video calling.",
-      feature3_title: "Communities",
-      feature3_desc: "Create groups and channels.",
-      feature4_title: "Shop",
-      feature4_desc: "Yo, cool shop. Prices are high, honestly.",
-      screenshots_title: "Screenshots",
-      screenshots_desc: "How Mayas looks inside - from chats to profile customization.",
-      customization_title: "Make your profile yours",
-      customization_desc: "Frames, shimmer effects, statuses.",
-      custom_li1: "Profile glow",
-      custom_li2: "Unique frames",
-      custom_li3: "Emoji statuses",
-      download_title: "Ready to try it?",
-      download_desc: "Grab the APK from GitHub and install it. It is free.",
-      download_btn: "Download APK",
-      download_install: "How to install",
-      qr_title: "Get it on your phone",
-      qr_hint: "Point your phone’s camera at the QR code to open the install page.",
-      footer_terms: "Terms", footer_status: "Status",
-      nav_faq: "FAQ",
-      faq_title: "Frequently asked questions",
-      faq_desc: "Everything worth knowing before you install.",
-      accounts_kicker: "ACCOUNTS",
-      accounts_title: "Multiple accounts",
-      accounts_desc: "Switch between profiles in a couple of taps.",
-      screenshots_hint: "Tap a screenshot to view it full size",
-      lb_close: "Close",
-      lb_prev: "Previous",
-      lb_next: "Next",
-      shot_cap_1: "Chat list",
-      shot_cap_2: "Channel",
-      shot_cap_3: "Profile",
-      shot_cap_4: "Shop",
-      shot_cap_5: "Settings",
-      shot_cap_6: "MAYAS+ subscription",
-      shot_cap_7: "Mesh network",
-      shot_cap_8: "Channel profile",
-      faq_q1: "Is Mayas official Telegram?",
-      faq_a1: "No. Mayas is an independent project built from scratch. It's not affiliated with Telegram, WhatsApp, or any other messenger.",
-      faq_q2: "Which platforms does Mayas support?",
-      faq_a2: "Android via the APK from GitHub Releases, plus a web version that opens straight in your browser, no install needed.",
-      faq_q3: "How much does Mayas cost?",
-      faq_a3: "The app is free and the source code is open on GitHub. The MAYAS+ subscription is still a work in progress (WIP).",
-      faq_q4: "Why APK and not the Play Store?",
-      faq_a4: "Mayas is a young independent project and isn't published on Google Play yet. The APK installs directly and updates via GitHub Releases.",
-      faq_q5: "How do I report a bug or suggest an idea?",
-      faq_a5: "Open an Issue in the project's GitHub repository — the link is in the site header.",
-      news_title: "News",
-      news_badge: "News"
-    },
-    es: {
-      meta_title: "Mayas — mensajería para Android con chats, llamadas y canales",
-      meta_description: "Mayas — una mensajería gratuita y de código abierto para Android y web: chats, llamadas, grupos, canales, varias cuentas y personalización de perfil. Descarga el APK.",
-      nav_features: "Funciones",
-      nav_screenshots: "Capturas",
-      nav_customization: "Personalización",
-      nav_download: "Descargar",
-      nav_web: "Versión web",
-      nav_download_btn: "Descargar",
-      hero_title: "Mayas.<br>Un mensajero con marcos, brillo y una tienda donde todo es carísimo.",
-      hero_desc: "Chats, llamadas, grupos y canales. Hay app para Android y versión web, y el código es abierto.",
-      hero_btn_download: "Descargar APK",
-      hero_btn_web: "Versión web",
-      hero_btn_github: "GitHub del creador",
-      hero_eyebrow: "MAYAS / MESSENGER",
-      hero_pill1: "Android",
-      hero_pill2: "Web",
-      hero_pill3: "Código abierto",
-      platform_kicker: "Una cuenta - genial",
-      nav_roadmap: "Roadmap", features_kicker: "FUNCIONES", features_desc: "La interfaz está pensada para comunicarse (supongo). Toca una categoría y mira cómo se ve dentro de Mayas.", feature_live: "MAYAS / LIVE PREVIEW", feature_switch_hint: "Elige otra pestaña", feature5_title: "Mensajes", feature5_desc: "Texto, multimedia, reacciones y estilos de mensajes.", feature7_title: "Personalización", feature7_desc: "Temas, marcos y estilo del perfil.", custom_kicker: "TU PERFIL", custom_control_glow: "Brillo", custom_control_frame: "Marco", custom_control_status: "Estado", custom_control_note: "Pulsa para cambiar la vista", custom_preview_sub: "Tu perfil, tus reglas.", roadmap_kicker: "QUÉ SIGUE", roadmap_title: "Lo que viene", roadmap_desc: "Sin fechas exactas: sale cuando esté listo.", roadmap_done: "LISTO", roadmap_done_title: "Ya está", roadmap_done_1: "Aplicación Android", roadmap_done_2: "Chats y comunidades", roadmap_done_3: "Versión web", roadmap_next: "EN PROGRESO", roadmap_next_title: "En lo que trabajo", roadmap_next_1: "Búsqueda y navegación", roadmap_next_2: "Efectos y estilos de mensajes", roadmap_next_3: "Mejoras de llamadas", roadmap_plan: "PLANES", roadmap_plan_title: "Después", roadmap_plan_1: "Nuevas opciones de perfil", roadmap_plan_2: "Nuevas herramientas de comunicación", roadmap_plan_3: "Cliente para Windows", changelog_kicker: "GITHUB / RELEASES", changelog_title: "Últimas actualizaciones", changelog_desc: "La lista se carga directamente desde GitHub Releases.", changelog_all: "Todos los lanzamientos", changelog_loading: "Cargando lanzamientos…", changelog_error: "No se pudieron cargar. Abrir GitHub →", changelog_release: "Lanzamiento", changelog_no_notes: "Sin notas de lanzamiento.",
-      feature_profile_title: "Perfil", feature_profile_desc: "Marcos, brillo y estados hacen que tu perfil destaque.",
-
-      stats1_label: "Aplicación principal",
-      stats2_label: "Funciona en el navegador",
-      stats3_label: "Código del proyecto",
-      web_kicker: "MAYAS WEB",
-      web_title: "Abre Mayas ahora",
-      web_desc: "¿No quieres instalar el APK? La versión web ya está lista en tu navegador.",
-      web_btn: "Abrir versión web",
-      features_title: "Solo una lista de funciones",
-      feature1_title: "Chats",
-      feature1_desc: "Mensajes directos y conversaciones en grupo.",
-      feature2_title: "Llamadas",
-      feature2_desc: "Llamadas de voz y video.",
-      feature3_title: "Comunidades",
-      feature3_desc: "Crea grupos y canales.",
-      feature4_title: "Tienda",
-      feature4_desc: "Oye, qué tienda. Los precios son altos, de verdad.",
-      screenshots_title: "Capturas",
-      screenshots_desc: "Cómo se ve Mayas por dentro - de los chats a la personalización del perfil.",
-      customization_title: "Haz tuyo tu perfil",
-      customization_desc: "Marcos, efectos brillantes, estados.",
-      custom_li1: "Brillo de perfil",
-      custom_li2: "Marcos únicos",
-      custom_li3: "Estados con emojis",
-      download_title: "¿Listo para probarlo?",
-      download_desc: "Descarga el APK desde GitHub e instálalo. Es gratis.",
-      download_btn: "Descargar APK",
-      download_install: "Cómo instalar",
-      qr_title: "Descárgala en tu móvil",
-      qr_hint: "Apunta la cámara del móvil al código QR para abrir la página de instalación.",
-      footer_terms: "Términos", footer_status: "Estado",
-      nav_faq: "FAQ",
-      faq_title: "Preguntas frecuentes",
-      faq_desc: "Todo lo que conviene saber antes de instalar.",
-      accounts_kicker: "CUENTAS",
-      accounts_title: "Varias cuentas",
-      accounts_desc: "Cambia entre perfiles en un par de toques.",
-      screenshots_hint: "Pulsa una captura para verla en grande",
-      lb_close: "Cerrar",
-      lb_prev: "Anterior",
-      lb_next: "Siguiente",
-      shot_cap_1: "Lista de chats",
-      shot_cap_2: "Canal",
-      shot_cap_3: "Perfil",
-      shot_cap_4: "Tienda",
-      shot_cap_5: "Ajustes",
-      shot_cap_6: "Suscripción MAYAS+",
-      shot_cap_7: "Red Mesh",
-      shot_cap_8: "Perfil del canal",
-      faq_q1: "¿Mayas es el Telegram oficial?",
-      faq_a1: "No. Mayas es un proyecto independiente creado desde cero. No está afiliado a Telegram, WhatsApp ni a ningún otro mensajero.",
-      faq_q2: "¿Qué plataformas admite Mayas?",
-      faq_a2: "Android mediante el APK de GitHub Releases, además de una versión web que se abre directamente en el navegador, sin instalación.",
-      faq_q3: "¿Cuánto cuesta Mayas?",
-      faq_a3: "La app es gratuita y el código fuente es abierto, disponible en GitHub. La suscripción MAYAS+ sigue en desarrollo (WIP).",
-      faq_q4: "¿Por qué APK y no la Play Store?",
-      faq_a4: "Mayas es un proyecto independiente joven y aún no está publicado en Google Play. El APK se instala directamente y se actualiza mediante GitHub Releases.",
-      faq_q5: "¿Cómo reporto un error o sugiero una idea?",
-      faq_a5: "Abre un Issue en el repositorio de GitHub del proyecto; el enlace está en la cabecera del sitio.",
-      news_title: "Novedades",
-      news_badge: "Novedad"
-    },
-    de: {
-      meta_title: "Mayas — Messenger für Android mit Chats, Anrufen und Kanälen",
-      meta_description: "Mayas — ein kostenloser Open-Source-Messenger für Android und Web: Chats, Anrufe, Gruppen, Kanäle, mehrere Konten und Profilanpassung. APK herunterladen.",
-      nav_features: "Funktionen",
-      nav_screenshots: "Screenshots",
-      nav_customization: "Anpassung",
-      nav_download: "Herunterladen",
-      nav_web: "Web-Version",
-      nav_download_btn: "Herunterladen",
-      hero_title: "Mayas.<br>Ein Messenger mit Rahmen, Leuchten und einem Shop, in dem alles teuer ist.",
-      hero_desc: "Chats, Anrufe, Gruppen und Kanäle. Es gibt eine Android-App und eine Web-Version, der Code ist offen.",
-      hero_btn_download: "APK herunterladen",
-      hero_btn_web: "Web-Version",
-      hero_btn_github: "GitHub des Entwicklers",
-      hero_eyebrow: "MAYAS / MESSENGER",
-      hero_pill1: "Android",
-      hero_pill2: "Web",
-      hero_pill3: "Open Source",
-      platform_kicker: "Ein Konto - cool",
-      nav_roadmap: "Roadmap", features_kicker: "FUNKTIONEN", features_desc: "Die Oberfläche ist ums Kommunizieren herum gebaut (wahrscheinlich). Tippe auf eine Kategorie und sieh, wie sie in Mayas aussieht.", feature_live: "MAYAS / LIVE PREVIEW", feature_switch_hint: "Andere Registerkarte wählen", feature5_title: "Nachrichten", feature5_desc: "Text, Medien, Reaktionen und Nachrichten-Design.", feature7_title: "Anpassung", feature7_desc: "Themes, Rahmen und Profilgestaltung.", custom_kicker: "DEIN PROFIL", custom_control_glow: "Glow", custom_control_frame: "Rahmen", custom_control_status: "Status", custom_control_note: "Klicken, um die Vorschau zu ändern", custom_preview_sub: "Dein Profil, deine Regeln.", roadmap_kicker: "WAS KOMMT", roadmap_title: "Wie es weitergeht", roadmap_desc: "Ohne feste Termine: kommt, wenn es fertig ist.", roadmap_done: "FERTIG", roadmap_done_title: "Schon da", roadmap_done_1: "Android-App", roadmap_done_2: "Chats und Communities", roadmap_done_3: "Web-Version", roadmap_next: "IN ARBEIT", roadmap_next_title: "Woran ich arbeite", roadmap_next_1: "Suche und Navigation", roadmap_next_2: "Nachrichteneffekte und Styling", roadmap_next_3: "Verbesserungen bei Anrufen", roadmap_plan: "PLÄNE", roadmap_plan_title: "Später", roadmap_plan_1: "Neue Profiloptionen", roadmap_plan_2: "Neue Kommunikationstools", roadmap_plan_3: "Windows-Client", changelog_kicker: "GITHUB / RELEASES", changelog_title: "Letzte Updates", changelog_desc: "Diese Liste wird direkt aus GitHub Releases geladen.", changelog_all: "Alle Releases", changelog_loading: "Releases werden geladen…", changelog_error: "Releases konnten nicht geladen werden. GitHub öffnen →", changelog_release: "Release", changelog_no_notes: "Keine Release-Notizen.",
-      feature_profile_title: "Profil", feature_profile_desc: "Rahmen, Glow und Status machen dein Profil unverwechselbar.",
-
-      stats1_label: "Hauptanwendung",
-      stats2_label: "Direkt im Browser",
-      stats3_label: "Quellcode des Projekts",
-      web_kicker: "MAYAS WEB",
-      web_title: "Mayas jetzt öffnen",
-      web_desc: "Keine Lust auf die APK? Die Web-Version läuft direkt in deinem Browser.",
-      web_btn: "Web-Version öffnen",
-      features_title: "Nur eine Liste von Funktionen",
-      feature1_title: "Chats",
-      feature1_desc: "Direktnachrichten und Gruppengespräche.",
-      feature2_title: "Anrufe",
-      feature2_desc: "Sprach- und Videoanrufe.",
-      feature3_title: "Communities",
-      feature3_desc: "Erstelle Gruppen und Kanäle.",
-      feature4_title: "Shop",
-      feature4_desc: "Yo, cooler Shop. Die Preise sind hoch, ehrlich.",
-      screenshots_title: "Screenshots",
-      screenshots_desc: "So sieht Mayas von innen aus - von Chats bis zur Profilanpassung.",
-      customization_title: "Gestalte dein Profil",
-      customization_desc: "Rahmen, Glanzeffekte, Status.",
-      custom_li1: "Profil-Glow",
-      custom_li2: "Einzigartige Rahmen",
-      custom_li3: "Emoji-Status",
-      download_title: "Bereit, es auszuprobieren?",
-      download_desc: "APK von GitHub laden und installieren. Kostet nichts.",
-      download_btn: "APK herunterladen",
-      download_install: "So installierst du es",
-      qr_title: "Aufs Handy laden",
-      qr_hint: "Richte die Handykamera auf den QR-Code, um die Installationsseite zu öffnen.",
-      footer_terms: "Nutzungsbedingungen", footer_status: "Status",
-      nav_faq: "FAQ",
-      faq_title: "Häufig gestellte Fragen",
-      faq_desc: "Alles Wichtige vor der Installation.",
-      accounts_kicker: "KONTEN",
-      accounts_title: "Mehrere Konten",
-      accounts_desc: "Wechsle mit zwei Tipps zwischen Profilen.",
-      screenshots_hint: "Tippe auf einen Screenshot, um ihn groß zu sehen",
-      lb_close: "Schließen",
-      lb_prev: "Zurück",
-      lb_next: "Weiter",
-      shot_cap_1: "Chatliste",
-      shot_cap_2: "Kanal",
-      shot_cap_3: "Profil",
-      shot_cap_4: "Shop",
-      shot_cap_5: "Einstellungen",
-      shot_cap_6: "MAYAS+-Abo",
-      shot_cap_7: "Mesh-Netzwerk",
-      shot_cap_8: "Kanalprofil",
-      faq_q1: "Ist Mayas das offizielle Telegram?",
-      faq_a1: "Nein. Mayas ist ein eigenständiges, von Grund auf entwickeltes Projekt. Es steht in keiner Verbindung zu Telegram, WhatsApp oder anderen Messengern.",
-      faq_q2: "Welche Plattformen unterstützt Mayas?",
-      faq_a2: "Android über die APK aus den GitHub Releases sowie eine Web-Version, die direkt im Browser läuft — ganz ohne Installation.",
-      faq_q3: "Was kostet Mayas?",
-      faq_a3: "Die App ist kostenlos, der Quellcode ist offen auf GitHub verfügbar. Das Abo MAYAS+ ist noch in Arbeit (WIP).",
-      faq_q4: "Warum APK statt Play Store?",
-      faq_a4: "Mayas ist ein junges, unabhängiges Projekt und noch nicht bei Google Play veröffentlicht. Die APK wird direkt installiert und über GitHub Releases aktualisiert.",
-      faq_q5: "Wie melde ich einen Fehler oder schlage eine Idee vor?",
-      faq_a5: "Über ein Issue im GitHub-Repository des Projekts — den Link findest du im Seitenkopf.",
-      news_title: "Neuigkeiten",
-      news_badge: "News"
-    },
-    ja: {
-      meta_title: "Mayas — チャット・通話・チャンネルのAndroidメッセンジャー",
-      meta_description: "Mayas — AndroidとWebで使える無料のオープンソースメッセンジャー。チャット、通話、グループ、チャンネル、複数アカウント、プロフィールのカスタマイズに対応。APKをダウンロード。",
-      nav_features: "機能",
-      nav_screenshots: "スクリーンショット",
-      nav_customization: "カスタマイズ",
-      nav_download: "ダウンロード",
-      nav_web: "ウェブ版",
-      nav_download_btn: "ダウンロード",
-      hero_title: "Mayas。<br>フレームと光る演出、そして何でも高いショップがあるメッセンジャー。",
-      hero_desc: "チャット、通話、グループ、チャンネル。Androidアプリとウェブ版があり、コードは公開されています。",
-      hero_btn_download: "APKをダウンロード",
-      hero_btn_web: "ウェブ版",
-      hero_btn_github: "開発者のGitHub",
-      hero_eyebrow: "MAYAS / MESSENGER",
-      hero_pill1: "Android",
-      hero_pill2: "Web",
-      hero_pill3: "オープンソース",
-      platform_kicker: "1つのアカウント - 最高",
-      nav_roadmap: "ロードマップ", features_kicker: "FEATURES", features_desc: "UIはコミュニケーション中心に作られています（たぶん）。カテゴリを押すと、Mayas内での見た目を確認できます。", feature_live: "MAYAS / LIVE PREVIEW", feature_switch_hint: "別のタブを選択", feature5_title: "メッセージ", feature5_desc: "テキスト、メディア、リアクション、メッセージ装飾。", feature7_title: "カスタマイズ", feature7_desc: "テーマ、フレーム、プロフィールのデザイン。", custom_kicker: "YOUR PROFILE", custom_control_glow: "グロー", custom_control_frame: "フレーム", custom_control_status: "ステータス", custom_control_note: "タップしてプレビューを変更", custom_preview_sub: "あなたのプロフィール、あなたのルール。", roadmap_kicker: "WHAT'S NEXT", roadmap_title: "これから", roadmap_desc: "日付の約束はなし。できたら出ます。", roadmap_done: "完了", roadmap_done_title: "もうあるもの", roadmap_done_1: "Android アプリ", roadmap_done_2: "チャットとコミュニティ", roadmap_done_3: "Web 版", roadmap_next: "開発中", roadmap_next_title: "作業中", roadmap_next_1: "検索とナビゲーション", roadmap_next_2: "メッセージ効果と装飾", roadmap_next_3: "通話の改善", roadmap_plan: "PLAN", roadmap_plan_title: "そのうち", roadmap_plan_1: "新しいプロフィール機能", roadmap_plan_2: "新しいコミュニケーション機能", roadmap_plan_3: "Windowsクライアント", changelog_kicker: "GITHUB / RELEASES", changelog_title: "最新アップデート", changelog_desc: "GitHub Releases から直接読み込みます。", changelog_all: "すべてのリリース", changelog_loading: "リリースを読み込み中…", changelog_error: "読み込めませんでした。GitHub を開く →", changelog_release: "リリース", changelog_no_notes: "リリースノートはありません。",
-      feature_profile_title: "プロフィール", feature_profile_desc: "フレーム、グロー、ステータスでプロフィールを自分らしく。",
-
-      stats1_label: "メインアプリ",
-      stats2_label: "ブラウザで利用可能",
-      stats3_label: "プロジェクトのソースコード",
-      web_kicker: "MAYAS WEB",
-      web_title: "今すぐMayasを開く",
-      web_desc: "APKをインストールしたくない？ ウェブ版ならブラウザですぐに使えます。",
-      web_btn: "ウェブ版を開く",
-      features_title: "ただの機能リスト",
-      feature1_title: "チャット",
-      feature1_desc: "個人メッセージとグループ会話。",
-      feature2_title: "通話",
-      feature2_desc: "音声通話とビデオ通話。",
-      feature3_title: "コミュニティ",
-      feature3_desc: "グループやチャンネルを作成。",
-      feature4_title: "ショップ",
-      feature4_desc: "ショップ、いい感じです。値段は高めです、ほんとに。",
-      screenshots_title: "スクリーンショット",
-      screenshots_desc: "Mayasの中身はこんな感じ — チャットからプロフィールのカスタマイズまで。",
-      customization_title: "プロフィールを自分らしく",
-      customization_desc: "フレーム、輝きエフェクト、ステータス。",
-      custom_li1: "プロフィールの発光",
-      custom_li2: "ユニークなフレーム",
-      custom_li3: "絵文字ステータス",
-      download_title: "試してみますか？",
-      download_desc: "GitHubからAPKをダウンロードしてインストール。無料です。",
-      download_btn: "APKをダウンロード",
-      download_install: "インストール方法",
-      qr_title: "スマホで入手",
-      qr_hint: "スマホのカメラでQRコードを読み取ると、インストールページが開きます。",
-      footer_terms: "利用規約", footer_status: "ステータス",
-      nav_faq: "FAQ",
-      faq_title: "よくある質問",
-      faq_desc: "インストール前に知っておきたいこと。",
-      accounts_kicker: "アカウント",
-      accounts_title: "複数アカウント",
-      accounts_desc: "数回のタップでプロフィールを切り替え。",
-      screenshots_hint: "スクリーンショットをタップすると拡大表示",
-      lb_close: "閉じる",
-      lb_prev: "前へ",
-      lb_next: "次へ",
-      shot_cap_1: "チャット一覧",
-      shot_cap_2: "チャンネル",
-      shot_cap_3: "プロフィール",
-      shot_cap_4: "ショップ",
-      shot_cap_5: "設定",
-      shot_cap_6: "MAYAS+サブスクリプション",
-      shot_cap_7: "Meshネットワーク",
-      shot_cap_8: "チャンネルのプロフィール",
-      faq_q1: "Mayasは公式のTelegramですか？",
-      faq_a1: "いいえ。Mayasはゼロから開発された独立プロジェクトです。Telegram、WhatsAppなど他のメッセンジャーとは関係ありません。",
-      faq_q2: "Mayasはどのプラットフォームに対応していますか？",
-      faq_a2: "GitHub ReleasesのAPKによるAndroid、そしてインストール不要でブラウザから直接開けるウェブ版に対応しています。",
-      faq_q3: "Mayasの料金はいくらですか？",
-      faq_a3: "アプリは無料で、ソースコードはGitHubで公開されています。MAYAS+のサブスクリプションは現在開発中（WIP）です。",
-      faq_q4: "なぜGoogle PlayではなくAPKなのですか？",
-      faq_a4: "Mayasは若い独立プロジェクトで、まだGoogle Playには公開されていません。APKは直接インストールでき、GitHub Releases経由で更新されます。",
-      faq_q5: "不具合の報告やアイデアの提案はどうすればいいですか？",
-      faq_a5: "プロジェクトのGitHubリポジトリでIssueを作成してください。リンクはサイトのヘッダーにあります。",
-      news_title: "ニュース",
-      news_badge: "ニュース"
-    }
-  };
-
-  let currentLang = 'ru';
-
-  function applyFeature(name) {
-    const data = featureData[name];
-    if (!data) return;
-
-    const title = document.getElementById('featurePreviewTitle');
-    const desc = document.getElementById('featurePreviewDesc');
-    const tag = document.getElementById('featurePreviewTag');
-    const image = document.getElementById('featurePreviewImage');
-
-    if (title) title.textContent = getTranslation(currentLang, data.titleKey, name);
-    if (desc) desc.textContent = getTranslation(currentLang, data.descKey);
-    if (tag) tag.textContent = data.tag;
-    if (image) {
-      image.src = data.image;
-      image.alt = data.alt;
-    }
-
-    document.querySelectorAll('.feature-tab').forEach(tab => {
-      const active = tab.dataset.feature === name;
-      tab.classList.toggle('is-active', active);
-      tab.setAttribute('aria-selected', active ? 'true' : 'false');
-    });
-  }
-
-  document.querySelectorAll('.feature-tab').forEach(tab => {
-    tab.addEventListener('click', () => applyFeature(tab.dataset.feature));
-  });
-
-  function applyLanguage(lang) {
-    const dict = translations[lang] || translations.ru;
-    currentLang = translations[lang] ? lang : 'ru';
-    document.documentElement.setAttribute('lang', currentLang);
-    document.querySelectorAll('[data-install-link]').forEach(a => a.setAttribute('href', 'install/?lang=' + currentLang));
-
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (dict[key] === undefined) return;
-      if (el.hasAttribute('data-i18n-attr')) {
-        el.setAttribute(el.getAttribute('data-i18n-attr'), dict[key]);
-      } else {
-        el.textContent = dict[key];
-      }
-    });
-
-    document.querySelectorAll('[data-i18n-html]').forEach(el => {
-      const key = el.getAttribute('data-i18n-html');
-      if (dict[key] === undefined) return;
-      el.innerHTML = dict[key];
-    });
-
-    document.title = dict.meta_title;
-    if (window.renderNews) window.renderNews(currentLang);
-    if (window.refreshLightboxLabels) window.refreshLightboxLabels();
-  }
-
-  function detectDefaultLang() {
-    const supported = Object.keys(translations);
-    const nav = (navigator.language || 'ru').slice(0, 2).toLowerCase();
-    return supported.includes(nav) ? nav : 'ru';
-  }
-
-  const langSelect = document.getElementById('langSelect');
-  const initialLang = detectDefaultLang();
-  langSelect.value = initialLang;
-  applyLanguage(initialLang);
-  applyFeature('chat');
-
-  langSelect.addEventListener('change', (e) => {
-    applyLanguage(e.target.value);
-    const activeFeature = document.querySelector('.feature-tab.is-active');
-    if (activeFeature) applyFeature(activeFeature.dataset.feature);
-    loadReleases();
-  });
-
-  // Theme toggle (persisted in localStorage)
-  const themeToggle = document.getElementById('themeToggle');
-  let savedTheme = null;
-  try { savedTheme = localStorage.getItem('mayas-theme'); } catch (_) {}
-  if (savedTheme === 'light') {
-    document.documentElement.setAttribute('data-theme', 'light');
-  }
-
-  function setTheme(theme) {
-    if (theme === 'light') document.documentElement.setAttribute('data-theme', 'light');
-    else document.documentElement.removeAttribute('data-theme');
-    try { localStorage.setItem('mayas-theme', theme); } catch (_) {}
-    themeToggle.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
-  }
-
-  setTheme(savedTheme === 'light' ? 'light' : 'dark');
-  themeToggle.addEventListener('click', () => {
-    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    setTheme(isLight ? 'dark' : 'light');
-  });
-
-  const GITHUB_RELEASES_URL = 'https://github.com/dan1eIDT/Mayas/releases';
-  const releaseList = document.getElementById('releaseList');
-  let releasesData = null;
-
-  function escapeText(value) {
-    const div = document.createElement('div');
-    div.textContent = value == null ? '' : String(value);
-    return div.innerHTML;
-  }
-
-  function formatReleaseDate(value) {
-    try {
-      return new Intl.DateTimeFormat(currentLang, { year: 'numeric', month: 'short', day: 'numeric' }).format(new Date(value));
-    } catch (_) {
-      return '';
-    }
-  }
-
-  function renderReleases() {
-    if (!releaseList) return;
-    const dict = translations[currentLang] || translations.ru;
-    if (!releasesData) {
-      releaseList.innerHTML = `<div class="release-error">${escapeText(dict.changelog_error)} <a href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">${escapeText(dict.changelog_all)} →</a></div>`;
-      return;
-    }
-    releaseList.innerHTML = releasesData.filter(r => !r.draft).slice(0, 3).map((release, index) => {
-      const tag = escapeText(release.tag_name || release.name || dict.changelog_release);
-      const title = escapeText(release.name || release.tag_name || dict.changelog_release);
-      const notes = String(release.body || '').replace(/\r?\n/g, ' ').replace(/\s+/g, ' ').trim();
-      const shortNotes = escapeText(notes ? (notes.length > 180 ? notes.slice(0, 177) + '…' : notes) : dict.changelog_no_notes);
-      const date = formatReleaseDate(release.published_at || release.created_at);
-      return `<article class="release-card${index === 0 ? ' is-latest' : ''}">
-        <div class="release-top"><span class="release-tag">${tag}</span><time datetime="${escapeText(release.published_at || release.created_at || '')}">${escapeText(date)}</time></div>
-        <h3>${title}</h3><p>${shortNotes}</p>
-        <a href="${escapeText(release.html_url || GITHUB_RELEASES_URL)}" target="_blank" rel="noopener noreferrer">${escapeText(dict.changelog_release)} →</a>
-      </article>`;
-    }).join('');
-  }
-
-  function renderBadge() {
-    const badge = document.getElementById('versionBadge');
-    const badgeText = document.getElementById('versionBadgeText');
-    if (!releasesData || !badge || !badgeText) return;
-    const latest = MayasReleases.latestStable(releasesData);
-    const version = latest && (latest.tag_name || latest.name);
-    if (!version) return;
-    const downloads = (latest.assets || []).reduce((sum, a) => sum + (a.download_count || 0), 0);
-    badgeText.textContent = downloads > 0 ? `${version} · ↓ ${downloads.toLocaleString(currentLang)}` : version;
-    badge.hidden = false;
-  }
-
-  function loadReleases() {
-    if (releasesData) {
-      renderReleases();
-      return Promise.resolve();
-    }
-    return MayasReleases.load().then((data) => {
-      releasesData = data;
-      MayasReleases.applyDownloadLinks(MayasReleases.latestStable(data));
-      renderBadge();
-    }).catch(() => {}).then(renderReleases);
-  }
-
-  loadReleases();
-</script>
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden>
-    <button class="lb-btn lb-close" id="lbClose" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <button class="lb-btn lb-prev" id="lbPrev" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
-    </button>
-    <figure class="lb-stage" id="lbStage">
-        <div class="lb-phone"><img id="lbImg" src="" alt=""></div>
-        <figcaption><span class="lb-count" id="lbCount"></span><span class="lb-cap" id="lbCap"></span></figcaption>
-    </figure>
-    <button class="lb-btn lb-next" id="lbNext" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
-    </button>
+<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="./"><img src="assets/app_icon.png" alt="" width="28" height="28"><span>Mayas</span></a><p data-i18n="foot_tag">Независимый мессенджер с открытым кодом от Project IDT.</p></div>
+<div><h4 data-i18n="foot_h_product">Продукт</h4><ul><li><a href="features/" data-i18n="nav_features">Возможности</a></li><li><a href="download/" data-i18n="nav_download">Скачать</a></li><li><a href="releases/" data-i18n="nav_releases">Релизы</a></li><li><a href="https://web.mayasapp.ru/" target="_blank" rel="noopener" data-i18n="nav_web">Веб-версия</a></li></ul></div>
+<div><h4 data-i18n="foot_h_res">Ресурсы</h4><ul><li><a href="install/" data-install-link data-i18n="btn_install">Как установить</a></li><li><a href="faq/" data-i18n="nav_faq">FAQ</a></li><li><a href="status/" data-i18n="foot_status">Статус сервисов</a></li></ul></div>
+<div><h4 data-i18n="foot_h_proj">Проект</h4><ul><li><a href="about/" data-i18n="nav_about">О проекте</a></li><li><a href="https://github.com/dan1eIDT/Mayas" target="_blank" rel="noopener">GitHub</a></li><li><a href="tos.html" data-i18n="foot_terms">Условия и конфиденциальность</a></li></ul></div>
 </div>
-
-
-<script>
-(function () {
-  const lightbox = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lbImg');
-  const lbCount = document.getElementById('lbCount');
-  const lbCap = document.getElementById('lbCap');
-  const lbStage = document.getElementById('lbStage');
-  const btnClose = document.getElementById('lbClose');
-  const btnPrev = document.getElementById('lbPrev');
-  const btnNext = document.getElementById('lbNext');
-  const shots = Array.from(document.querySelectorAll('.screenshots-grid .shot'));
-  const items = shots.map((el) => {
-    const img = el.querySelector('img');
-    return { src: img.getAttribute('src'), capKey: el.dataset.cap };
-  });
-
-  let index = 0;
-  let opener = null;
-  let closeTimer = null;
-
-  function caption(i) {
-    return getTranslation(currentLang, items[i].capKey, '');
-  }
-
-  function preload(i) {
-    const it = items[(i + items.length) % items.length];
-    const im = new Image();
-    im.src = it.src;
-  }
-
-  function show(i, instant) {
-    index = (i + items.length) % items.length;
-    const it = items[index];
-    lbCount.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
-    lbCap.textContent = caption(index);
-    lbImg.alt = caption(index);
-    if (instant) {
-      lbImg.src = it.src;
-    } else {
-      lbStage.classList.add('is-switching');
-      const next = new Image();
-      next.onload = next.onerror = function () {
-        lbImg.src = it.src;
-        lbStage.classList.remove('is-switching');
-      };
-      next.src = it.src;
-    }
-    preload(index + 1);
-    preload(index - 1);
-  }
-
-  function open(i, from) {
-    clearTimeout(closeTimer);
-    opener = from || null;
-    lightbox.hidden = false;
-    show(i, true);
-    document.documentElement.classList.add('lb-lock');
-    requestAnimationFrame(() => lightbox.classList.add('is-open'));
-    btnClose.focus({ preventScroll: true });
-  }
-
-  function close() {
-    lightbox.classList.remove('is-open');
-    document.documentElement.classList.remove('lb-lock');
-    closeTimer = setTimeout(() => { lightbox.hidden = true; }, 220);
-    if (opener) opener.focus({ preventScroll: true });
-  }
-
-  function isOpen() { return !lightbox.hidden && lightbox.classList.contains('is-open'); }
-
-  function refreshLabels() {
-    btnClose.setAttribute('aria-label', getTranslation(currentLang, 'lb_close', 'Close'));
-    btnPrev.setAttribute('aria-label', getTranslation(currentLang, 'lb_prev', 'Previous'));
-    btnNext.setAttribute('aria-label', getTranslation(currentLang, 'lb_next', 'Next'));
-    lightbox.setAttribute('aria-label', getTranslation(currentLang, 'screenshots_title', 'Screenshots'));
-    shots.forEach((el, i) => el.setAttribute('aria-label', caption(i)));
-  }
-  window.refreshLightboxLabels = refreshLabels;
-
-  shots.forEach((el, i) => {
-    el.setAttribute('role', 'button');
-    el.setAttribute('tabindex', '0');
-    el.addEventListener('click', () => open(i, el));
-    el.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        open(i, el);
-      }
-    });
-  });
-
-  btnClose.addEventListener('click', close);
-  btnPrev.addEventListener('click', () => show(index - 1));
-  btnNext.addEventListener('click', () => show(index + 1));
-
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox || e.target === lbStage) close();
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (!isOpen()) return;
-    if (e.key === 'Escape') { close(); }
-    else if (e.key === 'ArrowLeft') { show(index - 1); }
-    else if (e.key === 'ArrowRight') { show(index + 1); }
-    else if (e.key === 'Home') { show(0); }
-    else if (e.key === 'End') { show(items.length - 1); }
-    else if (e.key === 'Tab') {
-      const f = [btnClose, btnPrev, btnNext];
-      const pos = f.indexOf(document.activeElement);
-      e.preventDefault();
-      const nextPos = e.shiftKey ? (pos <= 0 ? f.length - 1 : pos - 1) : (pos + 1) % f.length;
-      f[nextPos].focus();
-    }
-  });
-
-  let startX = 0;
-  let startY = 0;
-  let tracking = false;
-  lightbox.addEventListener('touchstart', (e) => {
-    if (e.touches.length !== 1) { tracking = false; return; }
-    tracking = true;
-    startX = e.touches[0].clientX;
-    startY = e.touches[0].clientY;
-  }, { passive: true });
-  lightbox.addEventListener('touchend', (e) => {
-    if (!tracking) return;
-    tracking = false;
-    const t = e.changedTouches[0];
-    const dx = t.clientX - startX;
-    const dy = t.clientY - startY;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-      show(dx < 0 ? index + 1 : index - 1);
-    }
-  }, { passive: true });
-
-  refreshLabels();
-})();
-</script>
+<div class="foot-bot"><span>© Project IDT 2026</span><span data-i18n="foot_disc">Mayas — независимый проект, не связанный с Telegram, WhatsApp и другими сервисами.</span></div>
+</div></footer>
+<script src="assets/apk.js"></script>
+<script src="assets/vendor/qrcode.min.js"></script>
+<script src="assets/qr.js"></script>
+<script src="assets/news.js" defer></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

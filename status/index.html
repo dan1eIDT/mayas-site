@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Статус сервисов — Mayas</title>
 <meta name="description" content="Текущее состояние сайта, веб-версии и серверов Mayas.">
-<meta name="theme-color" content="#5b3fa0">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://mayasapp.ru/status/">
 <link rel="icon" type="image/png" href="../assets/app_icon.png">
 <link rel="apple-touch-icon" href="../assets/app_icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/sub.css">
 <script>try{if(localStorage.getItem("mayas-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
@@ -21,7 +21,7 @@
 <select class="lang" id="langSelect" aria-label="Language"><option value="ru">RU</option><option value="en">EN</option><option value="es">ES</option><option value="de">DE</option><option value="ja">JA</option></select></div>
 </header>
 <main>
-<div class="hero"><h1 data-i18n="title">Статус сервисов</h1><p data-i18n="desc">Проверки выполняются прямо в вашем браузере и обновляются раз в минуту.</p></div>
+<div class="hero"><h1 data-i18n="title">Статус сервисов</h1><p data-i18n="desc">Проверки выполняются прямо в твоём браузере и обновляются раз в минуту.</p></div>
 <div class="overall is-pending" id="overall" aria-live="polite"><span class="dot"></span><span id="overallText" data-i18n="chk">Проверяем…</span></div>
 <div class="checks" id="checks"></div>
 <div class="recheck"><button class="btn" id="recheck" type="button" data-i18n="again">Проверить снова</button><span class="updated" id="updated"></span></div>
@@ -36,7 +36,7 @@
   const TIMEOUT = 8000;
   const SLOW = 3000;
   const T = {
-    ru: { title: 'Статус сервисов', desc: 'Проверки выполняются прямо в вашем браузере и обновляются раз в минуту.', back: 'На сайт', chk: 'Проверяем…', ok_all: 'Всё работает', warn_all: 'Работает с замедлениями', bad_all: 'Есть сбои', again: 'Проверить снова', upd: 'Обновлено', site: 'Сайт', site_d: 'mayasapp.ru', web: 'Веб-версия', web_d: 'Открывается ли mayas-47778.web.app', cfg: 'Конфигурация Firebase', cfg_d: 'Отдаёт ли хостинг настройки подключения', db: 'База данных', db_d: 'Отвечает ли Firestore на запросы', gh: 'Релизы и APK', gh_d: 'GitHub Releases', ok: 'Работает', slow: 'Медленно', down: 'Недоступно', unk: 'Нет данных', pending: 'Проверка', rel: 'Последний релиз', ms: 'мс' },
+    ru: { title: 'Статус сервисов', desc: 'Проверки выполняются прямо в твоём браузере и обновляются раз в минуту.', back: 'На сайт', chk: 'Проверяем…', ok_all: 'Всё работает', warn_all: 'Работает с замедлениями', bad_all: 'Есть сбои', again: 'Проверить снова', upd: 'Обновлено', site: 'Сайт', site_d: 'mayasapp.ru', web: 'Веб-версия', web_d: 'Открывается ли mayas-47778.web.app', cfg: 'Конфигурация Firebase', cfg_d: 'Отдаёт ли хостинг настройки подключения', db: 'База данных', db_d: 'Отвечает ли Firestore на запросы', gh: 'Релизы и APK', gh_d: 'GitHub Releases', ok: 'Работает', slow: 'Медленно', down: 'Недоступно', unk: 'Нет данных', pending: 'Проверка', rel: 'Последний релиз', ms: 'мс' },
     en: { title: 'Service status', desc: 'Checks run right in your browser and refresh every minute.', back: 'Back to site', chk: 'Checking…', ok_all: 'All systems operational', warn_all: 'Running slower than usual', bad_all: 'Some services are down', again: 'Check again', upd: 'Updated', site: 'Website', site_d: 'mayasapp.ru', web: 'Web app', web_d: 'Is mayas-47778.web.app reachable', cfg: 'Firebase configuration', cfg_d: 'Does hosting serve the connection settings', db: 'Database', db_d: 'Does Firestore answer queries', gh: 'Releases and APK', gh_d: 'GitHub Releases', ok: 'Operational', slow: 'Slow', down: 'Down', unk: 'No data', pending: 'Checking', rel: 'Latest release', ms: 'ms' },
     es: { title: 'Estado de los servicios', desc: 'Las comprobaciones se hacen en tu navegador y se actualizan cada minuto.', back: 'Volver al sitio', chk: 'Comprobando…', ok_all: 'Todo funciona', warn_all: 'Funciona con lentitud', bad_all: 'Hay servicios caídos', again: 'Comprobar de nuevo', upd: 'Actualizado', site: 'Sitio web', site_d: 'mayasapp.ru', web: 'Versión web', web_d: 'Si mayas-47778.web.app está accesible', cfg: 'Configuración de Firebase', cfg_d: 'Si el hosting entrega los ajustes de conexión', db: 'Base de datos', db_d: 'Si Firestore responde a las consultas', gh: 'Versiones y APK', gh_d: 'GitHub Releases', ok: 'Funciona', slow: 'Lento', down: 'No disponible', unk: 'Sin datos', pending: 'Comprobando', rel: 'Última versión', ms: 'ms' },
     de: { title: 'Dienststatus', desc: 'Die Prüfungen laufen direkt in deinem Browser und werden jede Minute erneuert.', back: 'Zur Website', chk: 'Prüfe…', ok_all: 'Alles funktioniert', warn_all: 'Läuft langsamer als sonst', bad_all: 'Es gibt Störungen', again: 'Erneut prüfen', upd: 'Aktualisiert', site: 'Website', site_d: 'mayasapp.ru', web: 'Web-Version', web_d: 'Ist mayas-47778.web.app erreichbar', cfg: 'Firebase-Konfiguration', cfg_d: 'Liefert das Hosting die Verbindungseinstellungen', db: 'Datenbank', db_d: 'Antwortet Firestore auf Anfragen', gh: 'Releases und APK', gh_d: 'GitHub Releases', ok: 'Läuft', slow: 'Langsam', down: 'Nicht erreichbar', unk: 'Keine Daten', pending: 'Prüfung', rel: 'Neuestes Release', ms: 'ms' },
@@ -147,6 +147,5 @@
   runAll();
 })();
 </script>
-<script src="../assets/snow.js" defer></script>
 </body>
 </html>
