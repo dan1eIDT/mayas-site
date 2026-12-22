@@ -24,7 +24,9 @@
     const cached = readCache();
     if (cached && Date.now() - cached.t < TTL) return Promise.resolve(cached.data);
     if (inflight) return inflight;
-    inflight = fetch(API, { headers: { Accept: 'application/vnd.github+json' } })
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
+    inflight = fetch(API, { headers: { Accept: 'application/vnd.github+json' }, signal: ctrl.signal })
       .then((res) => {
         if (!res.ok) throw new Error('GitHub API ' + res.status);
         return res.json();
@@ -39,6 +41,7 @@
         throw err;
       })
       .finally(() => {
+        clearTimeout(timer);
         inflight = null;
       });
     return inflight;

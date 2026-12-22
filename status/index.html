@@ -48,6 +48,7 @@
   let keyPromise = null;
   let updated = null;
   let running = false;
+  let ghCache = null;
   const results = {};
   const order = ['site', 'web', 'cfg', 'db', 'gh'];
 
@@ -76,7 +77,7 @@
     site: () => Promise.resolve({ ms: null }),
     web: () => request(WEB, { mode: 'no-cors' }).then(() => ({})),
     cfg: () => getKey().then(() => ({})),
-    db: () => getKey().then((key) => {
+    db: () => getKey().catch(() => { const e = new Error('nokey'); e.soft = true; throw e; }).then((key) => {
       const body = { structuredQuery: { from: [{ collectionId: 'chats' }], where: { compositeFilter: { op: 'AND', filters: [
         { fieldFilter: { field: { fieldPath: 'type' }, op: 'EQUAL', value: { stringValue: 'CHANNEL' } } },
         { fieldFilter: { field: { fieldPath: 'isPublic' }, op: 'EQUAL', value: { booleanValue: true } } },
@@ -122,11 +123,19 @@
     let txt = t.ok_all;
     if (states.includes('pending')) { cls = 'is-pending'; txt = t.chk; }
     else if (states.includes('down')) { cls = 'is-down'; txt = t.bad_all; }
-    else if (states.includes('slow') || states.includes('unk')) { cls = 'is-slow'; txt = t.warn_all; }
+    else if (states.includes('slow')) { cls = 'is-slow'; txt = t.warn_all; }
     document.getElementById('overall').className = 'overall ' + cls;
     document.getElementById('overallText').textContent = txt;
     document.getElementById('updated').textContent = updated ? t.upd + ': ' + updated.toLocaleTimeString(lang) : '';
     document.getElementById('recheck').disabled = running;
+  }
+
+  function measureGh() {
+    if (ghCache && Date.now() - ghCache.at < 600000) return Promise.resolve(ghCache.r);
+    return measure(checks.gh).then((r) => {
+      if (r.state === 'ok' || r.state === 'slow') ghCache = { at: Date.now(), r };
+      return r;
+    });
   }
 
   function runAll() {
@@ -135,7 +144,7 @@
     keyPromise = null;
     order.forEach((k) => { results[k] = { state: 'pending' }; });
     render();
-    return Promise.all(order.map((k) => measure(checks[k]).then((r) => { results[k] = r; render(); })))
+    return Promise.all(order.map((k) => (k === 'gh' ? measureGh() : measure(checks[k])).then((r) => { results[k] = r; render(); })))
       .then(() => { updated = new Date(); running = false; render(); });
   }
 
@@ -147,5 +156,6 @@
   runAll();
 })();
 </script>
+<script src="../assets/snow.js" defer></script>
 </body>
 </html>

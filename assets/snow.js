@@ -2,8 +2,14 @@
 (function () {
   var KEY = 'mayas-snow';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Зимний сезон: 1 декабря — конец февраля (по часам посетителя)
+  var month = new Date().getMonth();
+  if (month !== 11 && month > 1) return;
   var enabled = !reduce;
-  try { if (localStorage.getItem(KEY) === 'off') enabled = false; } catch (_) {}
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved) enabled = saved === 'on';
+  } catch (_) {}
   var canvas = null, ctx = null, flakes = [], raf = 0, last = 0, w = 0, h = 0, dpr = 1, resizeTimer = 0;
   var root = document.documentElement;
 
@@ -109,7 +115,21 @@
     syncButtons();
   }
 
+  function addButton() {
+    var theme = document.getElementById('themeToggle');
+    if (!theme || document.querySelector('[data-snow-toggle]')) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'icon-btn snow-toggle';
+    b.setAttribute('data-snow-toggle', '');
+    b.setAttribute('aria-label', 'Снег');
+    b.setAttribute('data-i18n-aria', 'aria_snow');
+    b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>';
+    theme.parentNode.insertBefore(b, theme);
+  }
+
   function init() {
+    addButton();
     var btns = document.querySelectorAll('[data-snow-toggle]');
     for (var i = 0; i < btns.length; i++) {
       btns[i].addEventListener('click', function () { setEnabled(!enabled); });

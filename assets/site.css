@@ -373,3 +373,4 @@ h3{font-size:clamp(20px,2.2vw,26px);letter-spacing:-.025em;line-height:1.15}
   .foot-grid{grid-template-columns:1fr 1fr}
   .lb-prev{left:8px}.lb-next{right:8px}
 }
+.snow-toggle[aria-pressed=false]{opacity:.45}
